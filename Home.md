@@ -31,7 +31,7 @@ This animation change the fill color of the shape.
 The `desc` node value is :
    - `type` : `fillcolor`
    - `params` :
-      - `variable` : (string) name of the Flashbox variable
+      - `variable` : [string] name of the Flashbox variable
       - `color0` : (string) fill color name (or #rrggbb value) when the variable value is 0
       - `color1` : (string) fill color name (or #rrggbb value) when the variable value is 1
       - `colorN` : (optional) (string) fill color name (or #rrggbb value) for other variable values
