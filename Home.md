@@ -68,7 +68,7 @@ The `desc` node value is :
       - `variable` : (string) name of the Flashbox variable
       - `digits` : (number) number of fixed digits for the value
 
-##Animation `visibility`##
+##Animation _visibility_##
 
 This animation change the visibility of the shape.
 
