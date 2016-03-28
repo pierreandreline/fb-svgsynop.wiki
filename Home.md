@@ -53,6 +53,7 @@ The color constant names are :
 ##Animation _textvalue_##
 This animation replace special characters in a text object by the variables properties. The special characters are :
    - `%v` : will be replaced by the variable value
+   - `%n` : will be replaced by the variable name
    - `%d` : will be replaced by the variable description
    - `%u` : will be replaced by the variable unit
    - `%r` : will be replaced by the variable reference
