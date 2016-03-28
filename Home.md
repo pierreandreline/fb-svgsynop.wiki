@@ -26,13 +26,15 @@ The `desc' node value is a JSON object with animation parameters :
 
 ##Animation _fillcolor_##
 
+This animation change the fill color of the shape.
+
 The `desc` node value is :
    - `type` : `fillcolor`
    - `params` :
       - `variable` : (string) name of the Flashbox variable
-      - `color0` : (string) color name (or #rrggbb value) to fill the shape when the variable value is 0
-      - `color1` : (string) color name (or #rrggbb value) to fill the shape when the variable value is 1
-      - `colorN` : (optional) (string) color name (or #rrggbb value) to fill the shape when the variable value is different from 0 and 1
+      - `color0` : (string) fill color name (or #rrggbb value) when the variable value is 0
+      - `color1` : (string) fill color name (or #rrggbb value) when the variable value is 1
+      - `colorN` : (optional) (string) fill color name (or #rrggbb value) for other variable values
 
 The color constant names are :
    - `red`: `#FF0000`;
@@ -65,3 +67,14 @@ The `desc` node value is :
    - `params` :
       - `variable` : (string) name of the Flashbox variable
       - `digits` : (number) number of fixed digits for the value
+
+##Animation `visibility`##
+
+This animation change the visibility of the shape.
+
+The `desc` node value is :
+   - `type` : `visibility`
+   - `params` :
+      - `variable` : (string) name of the Flashbox variable
+      - `visibleValue` : (number) variable value to make the shape visible (otherwise it's hidden)
+
