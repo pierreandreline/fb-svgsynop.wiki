@@ -22,7 +22,7 @@ Example for an ellipse :+1:
 The id of the nodes is not important (not used for animations).
 
 The `title` node value keyword is : `fb-animation`.
-The `desc' node value is a JSON object with animation parameters :
+The `desc` node value is a JSON object with animation parameters :
    - `type` : [string] animation type (cf. animation types in the next paragraphs)
    - `params` : (JSON object) parameters. The properties of the `params` object depends on animation type
 
@@ -79,4 +79,3 @@ The `desc` node value is :
    - `params` :
       - `variable` : [string] name of the Flashbox variable
       - `visibleValue` : [number] variable value to make the shape visible (otherwise it's hidden)
-
