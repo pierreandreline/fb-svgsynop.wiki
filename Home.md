@@ -24,7 +24,7 @@ The id of the nodes is not important (not used for animations).
 The `title` node value keyword is : `fb-animation`.
 The `desc` node value is a JSON object with animation parameters :
    - `type` : [string] animation type (cf. animation types in the next paragraphs)
-   - `params` : (JSON object) parameters. The properties of the `params` object depends on animation type
+   - `params` : [JSON object] parameters. The properties of the `params` object depends on animation type
 
 ##Animation _fillcolor_##
 
