@@ -69,7 +69,8 @@ The `desc` node value is :
    - `type` : `textvalue`
    - `params` :
       - `variable` : [string] name of the Flashbox variable
-      - `digits` : [number] number of fixed digits for the value
+      - `digits` : [number] number of fixed digits for the value (used if if property `values` not defined)
+      - `values` : [optional] [Array] text for each value of the variable. Ex : `[{'value':0, 'text':'CLOSE'},  {'value':1, 'text':'OPEN'}]`
 
 ##Animation _visibility_##
 
