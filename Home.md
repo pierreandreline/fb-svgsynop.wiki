@@ -2,7 +2,7 @@ Welcome to the fb-svgsynop wiki!
 
 ##Introduction##
 An animation on a shape is configured with his `title` and `desc` nodes. Those nodes can be added manually in the SVG file but also directly with a SVG editor such as [Inkscape](https://inkscape.org/).
-Example for an ellipse :+1: 
+Example for an ellipse : 
 
 ```xml
 <ellipse id="path20945" cx="221.88222" cy="840.00653" rx="42.782909" ry="45.381062">
