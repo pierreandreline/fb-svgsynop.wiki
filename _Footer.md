@@ -1,0 +1,1 @@
+Flahsbox is a SCADA plateform from [Linaware](http://www.linaware.eu)
