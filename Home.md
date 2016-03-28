@@ -21,7 +21,7 @@ Example for an ellipse :
 ```
 The `title` node value keyword is : `fb-animation`.
 The `desc' node value is a JSON object with animation parameters :
-   - `type` : (string) animation type (cf. animation types in the next paragraphs)
+   - `type` : [string] animation type (cf. animation types in the next paragraphs)
    - `params` : (JSON object) parameters. The properties of the `params` object depends on animation type
 
 ##Animation _fillcolor_##
@@ -32,9 +32,9 @@ The `desc` node value is :
    - `type` : `fillcolor`
    - `params` :
       - `variable` : [string] name of the Flashbox variable
-      - `color0` : (string) fill color name (or #rrggbb value) when the variable value is 0
-      - `color1` : (string) fill color name (or #rrggbb value) when the variable value is 1
-      - `colorN` : (optional) (string) fill color name (or #rrggbb value) for other variable values
+      - `color0` : [string] fill color name (or #rrggbb value) when the variable value is 0
+      - `color1` : [string] fill color name (or #rrggbb value) when the variable value is 1
+      - `colorN` : [optional] [string] fill color name (or #rrggbb value) for other variable values
 
 The color constant names are :
    - `red`: `#FF0000`;
@@ -65,8 +65,8 @@ Example of a text object :
 The `desc` node value is :
    - `type` : `textvalue`
    - `params` :
-      - `variable` : (string) name of the Flashbox variable
-      - `digits` : (number) number of fixed digits for the value
+      - `variable` : [string] name of the Flashbox variable
+      - `digits` : [number] number of fixed digits for the value
 
 ##Animation _visibility_##
 
@@ -75,6 +75,6 @@ This animation change the visibility of the shape.
 The `desc` node value is :
    - `type` : `visibility`
    - `params` :
-      - `variable` : (string) name of the Flashbox variable
-      - `visibleValue` : (number) variable value to make the shape visible (otherwise it's hidden)
+      - `variable` : [string] name of the Flashbox variable
+      - `visibleValue` : [number] variable value to make the shape visible (otherwise it's hidden)
 
